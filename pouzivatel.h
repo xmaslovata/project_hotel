@@ -9,6 +9,8 @@ class Pouzivatel{
         QString getPrihlasMeno(){ return prihlasMeno; }
         QString getHeslo(){ return heslo; }
 
+        virtual ~Pouzivatel() {}; //spravne uvolnenie pamate
+
 }; // zakladna trieda
 class Host: public Pouzivatel {
     private:

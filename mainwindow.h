@@ -2,6 +2,11 @@
 
 #include <QMainWindow>
 
+#include <vector>
+#include "pouzivatel.h"
+
+using namespace std;
+
 QT_BEGIN_NAMESPACE
 namespace Ui {
     class MainWindow;
@@ -18,4 +23,7 @@ public:
 
 private:
     Ui::MainWindow *ui;
+    vector<Pouzivatel*> pouzivatelia; //* kazdy object zachova vsetky svoje udaje
+    void nacitajPouzivatelov(); //lebo ju pouziva iba trieda MainWindow
+    
 };

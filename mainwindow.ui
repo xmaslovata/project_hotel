@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>800</width>
-    <height>689</height>
+    <height>750</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -68,7 +68,7 @@ QDateEdit {
     <item>
      <widget class="QStackedWidget" name="stackedWidget">
       <property name="currentIndex">
-       <number>1</number>
+       <number>0</number>
       </property>
       <widget class="QWidget" name="prihlasenie">
        <layout class="QVBoxLayout" name="verticalLayout">
@@ -121,13 +121,13 @@ QDateEdit {
              <property name="sizeHint" stdset="0">
               <size>
                <width>20</width>
-               <height>20</height>
+               <height>40</height>
               </size>
              </property>
             </spacer>
            </item>
            <item>
-            <widget class="QComboBox" name="comboBox"/>
+            <widget class="QComboBox" name="prihlas_meno"/>
            </item>
            <item>
             <widget class="QLineEdit" name="lineEdit">
@@ -137,7 +137,7 @@ QDateEdit {
             </widget>
            </item>
            <item>
-            <widget class="QPushButton" name="pushButton">
+            <widget class="QPushButton" name="buttonPrihlasitsa">
              <property name="font">
               <font>
                <family>Arial</family>
@@ -230,6 +230,22 @@ QDateEdit {
             </widget>
            </item>
            <item>
+            <spacer name="verticalSpacer_4">
+             <property name="orientation">
+              <enum>Qt::Orientation::Vertical</enum>
+             </property>
+             <property name="sizeType">
+              <enum>QSizePolicy::Policy::Fixed</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
             <widget class="QGroupBox" name="groupBox">
              <property name="title">
               <string>Prichod:</string>
@@ -296,6 +312,16 @@ QDateEdit {
                   <height>0</height>
                  </size>
                 </property>
+                <property name="dateTime">
+                 <datetime>
+                  <hour>22</hour>
+                  <minute>0</minute>
+                  <second>0</second>
+                  <year>2026</year>
+                  <month>12</month>
+                  <day>2</day>
+                 </datetime>
+                </property>
                 <property name="calendarPopup">
                  <bool>true</bool>
                 </property>
@@ -303,7 +329,7 @@ QDateEdit {
                  <date>
                   <year>2026</year>
                   <month>12</month>
-                  <day>1</day>
+                  <day>2</day>
                  </date>
                 </property>
                </widget>
@@ -406,22 +432,6 @@ QDateEdit {
               <set>Qt::AlignmentFlag::AlignCenter</set>
              </property>
             </widget>
-           </item>
-           <item>
-            <spacer name="verticalSpacer_4">
-             <property name="orientation">
-              <enum>Qt::Orientation::Vertical</enum>
-             </property>
-             <property name="sizeType">
-              <enum>QSizePolicy::Policy::Fixed</enum>
-             </property>
-             <property name="sizeHint" stdset="0">
-              <size>
-               <width>20</width>
-               <height>20</height>
-              </size>
-             </property>
-            </spacer>
            </item>
           </layout>
          </widget>

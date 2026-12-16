@@ -16,6 +16,11 @@ qt_add_executable(project_hotel
     mainwindow.ui
 )
 
+# Nastavenie cesty k priečinku projektu na pracu s textovými subormi
+target_compile_definitions(project_hotel PRIVATE
+    PROJECT_DIR="${CMAKE_CURRENT_SOURCE_DIR}"
+)
+
 target_link_libraries(project_hotel PRIVATE Qt${QT_VERSION_MAJOR}::Widgets)
 
 set_target_properties(project_hotel PROPERTIES

@@ -1,0 +1,11 @@
+osoba;anna;1234;Anna;Novakova;Hlavna 12 Kosice
+osoba;peter;2345;Peter;Kovac;Mlynska 5 Presov
+osoba;martina;3456;Martina;Horvathova;Jarna 8 Bratislava
+osoba;jan;4567;Jan;Varga;Letna 15 Zilina
+osoba;lucia;5678;Lucia;Kralova;Zimna 3 Nitra
+firma;firma1;1111;Martin;Novak;Hlavna 10 Kosice;ABC s.r.o.;1
+firma;firma2;2222;Erika;Mala;Dlha 7 Presov;Sun Travel s.r.o.;0
+firma;firma3;3333;David;Urban;Nova 21 Bratislava;Tech Slovakia s.r.o.;1
+zamestnanec;admin;admin123;administrator
+zamestnanec;recepcia1;4444;recepcny
+zamestnanec;recepcia2;5555;recepcny
