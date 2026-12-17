@@ -130,7 +130,7 @@ QDateEdit {
             <widget class="QComboBox" name="prihlas_meno"/>
            </item>
            <item>
-            <widget class="QLineEdit" name="lineEdit">
+            <widget class="QLineEdit" name="heslo">
              <property name="echoMode">
               <enum>QLineEdit::EchoMode::Password</enum>
              </property>
@@ -314,7 +314,7 @@ QDateEdit {
                 </property>
                 <property name="dateTime">
                  <datetime>
-                  <hour>22</hour>
+                  <hour>20</hour>
                   <minute>0</minute>
                   <second>0</second>
                   <year>2026</year>

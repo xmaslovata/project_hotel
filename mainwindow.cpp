@@ -28,6 +28,22 @@ MainWindow::MainWindow(QWidget *parent)
     &QPushButton::clicked,
     this,
     [this]() {
+        int index_pouzivatel = ui->prihlas_meno->currentIndex();
+        if(index_pouzivatel == -1){
+            return;
+        }
+        QString zadane_heslo = ui->heslo->text();
+
+        if(pouzivatelia[index_pouzivatel]->getHeslo() != zadane_heslo){
+            ui->heslo->setStyleSheet("border: 2px solid red;");
+            QMessageBox::warning(this, "Chyba", "Nespravne heslo.");
+
+            ui->heslo->clear();    // vymazeme zadane heslo
+            ui->heslo->setFocus(); // vratime kurzor do pola pre heslo
+            return;
+        }
+
+        ui->heslo->setStyleSheet("");
         ui->stackedWidget->setCurrentWidget(ui->vyberIzby);
     }
     );
